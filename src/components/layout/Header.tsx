@@ -15,7 +15,7 @@ export const Header = observer(() => {
     <Box
       sx={{
         position: 'fixed',
-        top: '20px',
+        top: 0,
         left: 0,
         right: 0,
         width: '100%',
