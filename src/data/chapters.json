@@ -1,0 +1,74 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "name": "פרק א'",
+      "hebrewTitle": "תהילה לדוד",
+      "verses": 6,
+      "isRead": false
+    },
+    {
+      "id": 2,
+      "name": "פרק ב'",
+      "hebrewTitle": "למה רגשו גוים",
+      "verses": 12,
+      "isRead": false
+    },
+    {
+      "id": 3,
+      "name": "פרק ג'",
+      "hebrewTitle": "מזמור לדוד בברחו",
+      "verses": 9,
+      "isRead": false
+    },
+    {
+      "id": 4,
+      "name": "פרק ד'",
+      "hebrewTitle": "למנצח בנגינות",
+      "verses": 9,
+      "isRead": false
+    },
+    {
+      "id": 5,
+      "name": "פרק ה'",
+      "hebrewTitle": "למנצח אל הנחילות",
+      "verses": 13,
+      "isRead": false
+    },
+    {
+      "id": 6,
+      "name": "פרק ו'",
+      "hebrewTitle": "למנצח בנגינות על השמינית",
+      "verses": 11,
+      "isRead": false
+    },
+    {
+      "id": 7,
+      "name": "פרק ז'",
+      "hebrewTitle": "שגיון לדוד",
+      "verses": 18,
+      "isRead": false
+    },
+    {
+      "id": 8,
+      "name": "פרק ח'",
+      "hebrewTitle": "למנצח על הגתית",
+      "verses": 10,
+      "isRead": false
+    },
+    {
+      "id": 9,
+      "name": "פרק ט'",
+      "hebrewTitle": "למנצח על מות לבן",
+      "verses": 21,
+      "isRead": false
+    },
+    {
+      "id": 10,
+      "name": "פרק י'",
+      "hebrewTitle": "למה ה' תעמד ברחוק",
+      "verses": 18,
+      "isRead": false
+    }
+  ]
+}
