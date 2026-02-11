@@ -71,7 +71,7 @@ const App = observer(() => {
                     completedBooks={0}
                     remainingSections={stats.remainingChapters}
                     readSections={stats.readChapters}
-                    activeSections={stats.totalChapters}
+                    activeSections={appStore.beingReadChapters.length}
                   />
                 </Box>
                 
@@ -80,7 +80,7 @@ const App = observer(() => {
                   display: 'flex',
                   justifyContent: 'center',
                   marginTop: '30px',
-                  zIndex: 9,
+                  zIndex: 15,
                 }}>
                   <ActionBox />
                 </Box>
